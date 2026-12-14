@@ -16,7 +16,7 @@
 
 ### 下载与安装
 
-[GitHub 下载](https://github.com/HawkingChen/SokuMoba-Public/releases/tag/fantasychess-v0.1.57-cn)
+[Gitee 发行页](https://gitee.com/whzstsl/soku-moba-public/releases/tag/fantasychess-v0.1.57-cn) · [GitHub 下载](https://github.com/HawkingChen/SokuMoba-Public/releases/tag/fantasychess-v0.1.57-cn)
 
 准备好《东方非想天则》1.10a 和 SokuLauncher，下载 **`FantasyChess-0.1.57-cn.zip`**，任选一种方式安装。
 
